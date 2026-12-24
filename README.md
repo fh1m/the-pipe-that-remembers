@@ -30,7 +30,7 @@ It worked out how far away a pipe was from how big it looked, which is a good tr
 
 But I gave it the pipe's *width* and then measured its *height*. A pipe's a lot taller than it's wide. So every pipe looked enormous, and therefore very, very close.
 
-I got the old pool film back out in December 2026 and ran it again, before and after changing those two lines:
+The old pool film came back out in December 2026 and was run again, before and after changing those two lines:
 
 ![A frame of the pool film with one pipe boxed. As I wrote it: 0.3 m away, emergency, no pipes remembered. Two lines later: 5.1 m away, carry on, three pipes remembered](docs/img/real.jpg)
 
@@ -60,6 +60,7 @@ two lines changed        memories made: 5   says a pipe 4 m away is  4.0 m away 
 
 ## Being honest
 
+- **Who did what.** The versions are mine, from the nights they're dated. A coding agent (Claude) went back over them in December 2026, found both lines, and wrote `course.py`.
 - **The 5.1 m isn't measured either.** It's right if the pipe's 20 cm wide, and I think these were thinner, so they were nearer than that. It's wrong by a sensible amount now.
 - **Look at that picture again.** There's a nearer red pipe on the right, and the detector hasn't seen it. Memory was never the only problem.
 - **This steered a film, on my laptop.** I've no record of version 12 driving a robot.
