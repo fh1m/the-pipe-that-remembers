@@ -1,0 +1,5 @@
+numpy
+opencv-python
+scipy
+# only for running the versions on a camera or a film:
+# torch torchvision ultralytics
