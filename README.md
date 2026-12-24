@@ -60,7 +60,7 @@ two lines changed        memories made: 5   says a pipe 4 m away is  4.0 m away 
 
 ## Being honest
 
-- **Who did what.** The versions are mine, from the nights they're dated. A coding agent (Claude) went back over them in December 2026, found both lines, and wrote `course.py`.
+- **Who did what.** The versions are mine, from the nights they're dated. A coding agent went back over them in December 2026, found both lines, and wrote `course.py`.
 - **The 5.1 m isn't measured either.** It's right if the pipe's 20 cm wide, and I think these were thinner, so they were nearer than that. It's wrong by a sensible amount now.
 - **Look at that picture again.** There's a nearer red pipe on the right, and the detector hasn't seen it. Memory was never the only problem.
 - **This steered a film, on my laptop.** I've no record of version 12 driving a robot.
